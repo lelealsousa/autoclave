@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monitoramento de Autoclave</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="alertaTelaCheia">
+        <div class="mensagem">
+            ⚠ ALERTA: PRESSÃO CRÍTICA ⚠
+            <p>30 PSI ATINGIDOS</p>
+            <small>Sistema Bloqueado</small>
+        </div>
+    </div>
+
+    <div class="painel">
+
+        <h1>AUTOCLAVE HOSPITAL SAÚDE VITAL</h1>
+
+        <div class="pressao">
+            <span id="valorPressao">0</span>
+            <span class="psi">PSI</span>
+        </div>
+
+        <div class="barra">
+            <div id="nivelPressao"></div>
+        </div>
+
+        <div class="botoes">
+
+            <button id="btnInjetar">
+                INJETAR VAPOR (+5 PSI)
+            </button>
+
+            <button id="btnEscape">
+                ABRIR VÁLVULA DE ESCAPE
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
